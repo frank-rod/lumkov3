@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="LUMKO crea sitios web modernos, rápidos y estratégicos para marcas que necesitan estar online en 3 días."
+    />
+    <title>LUMKO Studio | Diseño web en 3 días</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="#" aria-label="LUMKO Studio inicio">
+          <img src="logo/logolargoparafondososcuros.PNG" alt="LUMKO" />
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="sr-only">Abrir menú</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <div class="nav-menu" id="primary-menu" data-menu>
+          <a href="#paquetes">Paquetes</a>
+          <a href="#portafolio">Portafolio</a>
+          <a href="#socios">Socios</a>
+          <a href="#contacto">Contacto</a>
+          <a class="nav-cta" href="#contacto">Cotizar</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section">
+        <div class="hero-grid container">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span></span> Estudio digital · Cancún & San Pedro</p>
+            <h1 class="hero-title">
+              <span>Diseño web.</span>
+              <span class="hero-title-accent">Rápido. Efectivo.</span>
+              <span>A tu medida.</span>
+            </h1>
+            <p class="hero-text">
+              Diseñamos soluciones digitales que conectan marcas con su audiencia.
+            </p>
+            <div class="hero-actions" aria-label="Acciones principales">
+              <a class="button button-primary" href="#paquetes">Ver paquetes</a>
+              <a class="button button-secondary" href="#portafolio">Ver portafolio</a>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="benefits container reveal" aria-label="Beneficios incluidos">
+        <article>
+          <img src="icons/calidadpremium.png" alt="" />
+          <h2>Calidad premium</h2>
+        </article>
+        <article>
+          <img src="icons/precioaccesible.png" alt="" />
+          <h2>Precio accesible</h2>
+        </article>
+        <article>
+          <img src="icons/garantia3dias.png" alt="" />
+          <h2>Garantía 3 días</h2>
+        </article>
+        <article>
+          <img src="icons/hostingincluido.png" alt="" />
+          <h2>Hosting incluido</h2>
+        </article>
+        <article>
+          <img src="icons/coberturatotal.png" alt="" />
+          <h2>Cobertura total</h2>
+        </article>
+      </section>
+
+      <section class="packages section" id="paquetes">
+        <div class="container">
+          <header class="section-intro section-intro-centered reveal">
+            <h2>
+              Encuentra el paquete
+              <strong>ideal para ti.</strong>
+            </h2>
+            <p>
+              Sitios web diseñados a la medida de tu negocio, listos para convertir
+              visitas en clientes.
+            </p>
+          </header>
+        </div>
+
+        <div class="container packages-stage reveal">
+          <nav class="packages-nav" role="tablist" aria-label="Paquetes disponibles" data-packages-nav>
+            <button class="packages-nav-item" type="button" role="tab" aria-selected="false" data-package="personal">
+              <span class="packages-nav-title">Personal</span>
+              <span class="packages-nav-arrow" aria-hidden="true"></span>
+            </button>
+            <button class="packages-nav-item active" type="button" role="tab" aria-selected="true" data-package="business">
+              <span class="packages-nav-flag">Más popular</span>
+              <span class="packages-nav-title">Business Web</span>
+              <span class="packages-nav-arrow" aria-hidden="true"></span>
+            </button>
+            <button class="packages-nav-item" type="button" role="tab" aria-selected="false" data-package="restaurante">
+              <span class="packages-nav-title">Restaurante</span>
+              <span class="packages-nav-arrow" aria-hidden="true"></span>
+            </button>
+            <button class="packages-nav-item" type="button" role="tab" aria-selected="false" data-package="eventos">
+              <span class="packages-nav-title">Eventos</span>
+              <span class="packages-nav-arrow" aria-hidden="true"></span>
+            </button>
+            <button class="packages-nav-item" type="button" role="tab" aria-selected="false" data-package="ecommerce">
+              <span class="packages-nav-title">E-commerce</span>
+              <span class="packages-nav-arrow" aria-hidden="true"></span>
+            </button>
+          </nav>
+
+          <div class="packages-stage-canvas" data-packages-canvas>
+            <article class="packages-capsule" data-package-content="personal" id="personal" role="tabpanel" aria-label="Paquete Personal">
+              <img class="packages-capsule-bg" src="assets/services/personal.png" alt="" loading="lazy" />
+              <div class="packages-capsule-content">
+                <p class="packages-capsule-label">Personal</p>
+                <h3>Ideal para emprendedores o profesionales.</h3>
+                <p class="packages-capsule-desc">Una página enfocada y rápida que comunica quién eres y lo que ofreces.</p>
+                <ul class="packages-capsule-features">
+                  <li>Diseño a medida</li>
+                  <li>Sitio de una página</li>
+                  <li>Formulario de contacto</li>
+                  <li>Entrega en 3 días</li>
+                </ul>
+                <div class="packages-capsule-meta">
+                  <div class="packages-capsule-price">$6,000 <span>MXN</span></div>
+                  <p class="packages-capsule-delivery">Entrega en 3 días naturales</p>
+                </div>
+                <a class="button button-primary" href="#contacto">Cotizar Personal</a>
+              </div>
+            </article>
+
+            <article class="packages-capsule active" data-package-content="business" id="business" role="tabpanel" aria-label="Paquete Business Web">
+              <img class="packages-capsule-bg" src="assets/services/business.png" alt="" loading="lazy" />
+              <div class="packages-capsule-content">
+                <span class="packages-capsule-badge">Más popular</span>
+                <p class="packages-capsule-label">Business Web</p>
+                <h3>Para marcas y empresas que necesitan crecer.</h3>
+                <p class="packages-capsule-desc">Un sitio multi-sección pensado para escalar tu marca y convertir visitas.</p>
+                <ul class="packages-capsule-features">
+                  <li>Diseño a medida</li>
+                  <li>Hasta 5 secciones</li>
+                  <li>Optimización básica</li>
+                  <li>Entrega en 3 días</li>
+                </ul>
+                <div class="packages-capsule-meta">
+                  <div class="packages-capsule-price">$9,000 <span>MXN</span></div>
+                  <p class="packages-capsule-delivery">Entrega en 3 días naturales</p>
+                </div>
+                <a class="button button-primary" href="#contacto">Cotizar Business Web</a>
+              </div>
+            </article>
+
+            <article class="packages-capsule" data-package-content="restaurante" id="restaurante" role="tabpanel" aria-label="Paquete Restaurante">
+              <img class="packages-capsule-bg" src="assets/services/restaurante.png" alt="" loading="lazy" />
+              <div class="packages-capsule-content">
+                <p class="packages-capsule-label">Restaurante</p>
+                <h3>Para menús, reservas y una experiencia digital.</h3>
+                <p class="packages-capsule-desc">Para que tu carta y tu vibe lleguen al cliente antes de que abra la puerta.</p>
+                <ul class="packages-capsule-features">
+                  <li>Menú digital</li>
+                  <li>Galería de platillos</li>
+                  <li>Mapa de ubicación</li>
+                  <li>Entrega en 3 días</li>
+                </ul>
+                <div class="packages-capsule-meta">
+                  <div class="packages-capsule-price">$6,000 <span>MXN</span></div>
+                  <p class="packages-capsule-delivery">Entrega en 3 días naturales</p>
+                </div>
+                <a class="button button-primary" href="#contacto">Cotizar Restaurante</a>
+              </div>
+            </article>
+
+            <article class="packages-capsule" data-package-content="eventos" id="eventos" role="tabpanel" aria-label="Paquete Eventos">
+              <img class="packages-capsule-bg" src="assets/services/eventos.png" alt="" loading="lazy" />
+              <div class="packages-capsule-content">
+                <p class="packages-capsule-label">Eventos</p>
+                <h3>Para bodas, congresos, fiestas y más.</h3>
+                <p class="packages-capsule-desc">Una landing especial con toda la información que tus invitados necesitan.</p>
+                <ul class="packages-capsule-features">
+                  <li>Cuenta regresiva</li>
+                  <li>Galería de fotos</li>
+                  <li>Información clave</li>
+                  <li>Entrega en 3 días</li>
+                </ul>
+                <div class="packages-capsule-meta">
+                  <div class="packages-capsule-price">$5,000 <span>MXN</span></div>
+                  <p class="packages-capsule-delivery">Entrega en 3 días naturales</p>
+                </div>
+                <a class="button button-primary" href="#contacto">Cotizar Eventos</a>
+              </div>
+            </article>
+
+            <article class="packages-capsule" data-package-content="ecommerce" id="ecommerce" role="tabpanel" aria-label="Paquete E-commerce">
+              <img class="packages-capsule-bg" src="assets/services/ecommerce.png" alt="" loading="lazy" />
+              <div class="packages-capsule-content">
+                <p class="packages-capsule-label">E-commerce</p>
+                <h3>Para vender en línea con todo lo necesario.</h3>
+                <p class="packages-capsule-desc">Una tienda completa, lista para cobrar, gestionar inventario y crecer.</p>
+                <ul class="packages-capsule-features">
+                  <li>Tienda en línea completa</li>
+                  <li>Pasarela de pagos</li>
+                  <li>Gestión de inventario</li>
+                  <li>Carrito de compras</li>
+                  <li>Panel de administración</li>
+                </ul>
+                <div class="packages-capsule-meta">
+                  <div class="packages-capsule-price">$26,000 <span>MXN</span></div>
+                  <p class="packages-capsule-delivery">Entrega en 60 días hábiles</p>
+                </div>
+                <a class="button button-primary" href="#contacto">Cotizar E-commerce</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="includes container">Todos los paquetes incluyen Dominio + Hosting + SSL básico.</p>
+      </section>
+
+      <section class="portfolio section" id="portafolio">
+        <div class="container portfolio-head reveal">
+          <div>
+            <p class="kicker">Diseño de páginas web</p>
+            <h2>Marcas que confían <strong>en LUMKO.</strong></h2>
+          </div>
+          <img class="portfolio-mark" src="logo/marca.png" alt="" aria-hidden="true" />
+        </div>
+
+        <div class="container portfolio-tabs reveal" role="tablist" aria-label="Filtrar por categoría" data-tabs>
+          <button class="portfolio-tab active" type="button" role="tab" aria-selected="true" data-filter="all">Todos</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="E-commerce">E-commerce</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Business">Business</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Personal">Personal</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Corporativo">Corporativo</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Real Estate">Real Estate</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Eventos">Eventos</button>
+          <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-filter="Restaurantes">Restaurantes</button>
+        </div>
+
+        <div class="carousel container reveal" data-carousel>
+          <button class="carousel-button prev" type="button" data-prev aria-label="Proyecto anterior">
+            <span aria-hidden="true"></span>
+          </button>
+          <div class="carousel-viewport">
+            <div class="carousel-track" data-track>
+              <a class="project-card" data-category="E-commerce" href="https://vicari.mx" target="_blank" rel="noreferrer">
+                <img src="images/vicari.png" alt="Screenshot del sitio web Vicari" loading="lazy" />
+                <div><h3>Vicari</h3><p>E-commerce</p></div>
+              </a>
+              <a class="project-card" data-category="Personal" href="https://fjrod.com" target="_blank" rel="noreferrer">
+                <img src="images/fjrod.png" alt="Screenshot del sitio web FJ Rod" loading="lazy" />
+                <div><h3>FJ Rod</h3><p>Personal</p></div>
+              </a>
+              <a class="project-card" data-category="Personal" href="https://scareaga.com" target="_blank" rel="noreferrer">
+                <img src="images/scareaga.png" alt="Screenshot del sitio web S. Careaga" loading="lazy" />
+                <div><h3>S. Careaga</h3><p>Personal</p></div>
+              </a>
+              <a class="project-card" data-category="Personal" href="https://www.drasaratrevino.com/" target="_blank" rel="noreferrer">
+                <img src="images/drasaratrevino.png" alt="Screenshot del sitio web Dra. Sara Treviño" loading="lazy" />
+                <div><h3>Dra. Sara Treviño</h3><p>Personal</p></div>
+              </a>
+              <a class="project-card" data-category="Corporativo" href="https://blakecorporation.com" target="_blank" rel="noreferrer">
+                <img src="images/blakecorporation.png" alt="Screenshot del sitio web Blake Corporation" loading="lazy" />
+                <div><h3>Blake Corporation</h3><p>Corporativo</p></div>
+              </a>
+              <a class="project-card" data-category="Corporativo" href="https://www.tltlawfirm.com/" target="_blank" rel="noreferrer">
+                <img src="images/tltlawfirm.png" alt="Screenshot del sitio web TLT Law Firm" loading="lazy" />
+                <div><h3>TLT Law Firm</h3><p>Corporativo</p></div>
+              </a>
+              <a class="project-card" data-category="Real Estate" href="https://www.cincodevenus.com/" target="_blank" rel="noreferrer">
+                <img src="images/cincodevenus.png" alt="Screenshot del sitio web Cinco de Venus" loading="lazy" />
+                <div><h3>Cinco de Venus</h3><p>Real Estate</p></div>
+              </a>
+              <a class="project-card" data-category="Eventos" href="https://www.rseventscancun.com/" target="_blank" rel="noreferrer">
+                <img src="images/rsevents.png" alt="Screenshot del sitio web RS Events" loading="lazy" />
+                <div><h3>RS Events</h3><p>Eventos</p></div>
+              </a>
+            </div>
+          </div>
+          <button class="carousel-button next" type="button" data-next aria-label="Siguiente proyecto">
+            <span aria-hidden="true"></span>
+          </button>
+          <div class="carousel-dots" data-dots aria-label="Seleccionar proyecto"></div>
+        </div>
+      </section>
+
+      <section class="founders section" id="socios">
+        <div class="container founders-grid reveal">
+          <header class="founders-head">
+            <p class="kicker"><span></span> Socios fundadores</p>
+            <h2>Detrás de <strong>LUMKO.</strong></h2>
+          </header>
+
+          <figure class="founders-photo">
+            <img src="images/socios.png" alt="Santiago C. y Frank R., socios fundadores de LUMKO" loading="lazy" />
+            <figcaption class="founders-photo-caption">* imagen representativa</figcaption>
+          </figure>
+
+          <div class="founders-body">
+            <p class="founders-intro">
+              Dos socios, dos backgrounds que se complementan. Estrategia,
+              datos y diseño en una sola conversación.
+            </p>
+
+            <div class="founders-cards">
+              <article class="founder-card">
+                <h3>Santiago C.</h3>
+                <ul>
+                  <li>Exatec, campus Monterrey 2023</li>
+                  <li>Licenciado en Mercadotecnia, especialidad en e-commerce</li>
+                  <li>Background de agencia, corporativo y pymes</li>
+                </ul>
+                <a class="founder-linkedin" href="https://www.linkedin.com/in/santicareaga/" target="_blank" rel="noreferrer" aria-label="LinkedIn de Santiago C.">
+                  <img src="images/linkedin.png" alt="" />
+                  <span>LinkedIn</span>
+                </a>
+              </article>
+
+              <article class="founder-card">
+                <h3>Frank R.</h3>
+                <ul>
+                  <li>Exatec, campus Monterrey 2022</li>
+                  <li>Licenciado en Finanzas</li>
+                  <li>Especialista en Business Intelligence y Data Science</li>
+                </ul>
+                <a class="founder-linkedin" href="https://www.linkedin.com/in/fjrodriguez00/" target="_blank" rel="noreferrer" aria-label="LinkedIn de Frank R.">
+                  <img src="images/linkedin.png" alt="" />
+                  <span>LinkedIn</span>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta container reveal" id="contacto">
+        <div class="cta-copy">
+          <p class="kicker">Cotiza tu proyecto</p>
+          <h2>¿Listo para que tu marca brille en línea?</h2>
+        </div>
+
+        <form class="contact-form" data-contact-form data-whatsapp="" novalidate>
+          <div class="field">
+            <label for="cf-name">Nombre <span class="required" aria-hidden="true">*</span></label>
+            <input id="cf-name" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre" />
+          </div>
+
+          <div class="field">
+            <label for="cf-phone">Teléfono <span class="required" aria-hidden="true">*</span></label>
+            <input id="cf-phone" name="telefono" type="tel" required autocomplete="tel" placeholder="+52 ..." />
+          </div>
+
+          <div class="field">
+            <label for="cf-email">Email <span class="optional">(opcional)</span></label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" />
+          </div>
+
+          <div class="field">
+            <label for="cf-package">Producto de interés <span class="required" aria-hidden="true">*</span></label>
+            <select id="cf-package" name="paquete" required>
+              <option value="" disabled selected>Selecciona un paquete</option>
+              <option>Personal</option>
+              <option>Business Web</option>
+              <option>Restaurante</option>
+              <option>Eventos</option>
+              <option>E-commerce</option>
+              <option>Otro / no estoy seguro</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cf-budget">Presupuesto estimado <span class="required" aria-hidden="true">*</span></label>
+            <select id="cf-budget" name="presupuesto" required>
+              <option value="" disabled selected>Elige un rango</option>
+              <option>Menos de $5,000 MXN</option>
+              <option>$5,000 – $10,000 MXN</option>
+              <option>$10,000 – $20,000 MXN</option>
+              <option>Más de $20,000 MXN</option>
+              <option>Aún no lo definimos</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cf-timeline">¿Cuándo lo necesitas?</label>
+            <select id="cf-timeline" name="plazo">
+              <option value="" disabled selected>Plazo aproximado</option>
+              <option>Lo antes posible</option>
+              <option>En 1–2 semanas</option>
+              <option>En 1 mes</option>
+              <option>Sin prisa, explorando</option>
+            </select>
+          </div>
+
+          <div class="field field-full">
+            <label for="cf-message">Cuéntanos sobre tu proyecto <span class="optional">(opcional)</span></label>
+            <textarea id="cf-message" name="mensaje" rows="3" placeholder="Sector, referencias, links, lo que quieras compartir..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="button button-primary">Enviar por WhatsApp</button>
+            <p class="form-note">Te responderemos en menos de 24 horas.</p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="logo/isotipo.png" alt="LUMKO" class="footer-isotipo" />
+          <p>Diseñamos sitios web modernos, estratégicos y enfocados en resultados.</p>
+        </div>
+        <nav aria-label="Enlaces rápidos">
+          <a href="#paquetes">Paquetes</a>
+          <a href="#portafolio">Portafolio</a>
+          <a href="#socios">Socios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="social">
+          <span>Síguenos</span>
+          <a href="#" aria-label="Instagram de LUMKO">@lumkostudio</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="src/script.js"></script>
+  </body>
+</html>

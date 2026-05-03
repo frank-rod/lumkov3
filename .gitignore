@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Editor / agent tooling (local only)
+.claude/
+.todos/
+.vscode/
+.idea/
+
+# Local design / agent context (not part of the site)
+PRODUCT.md
